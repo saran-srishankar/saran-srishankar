@@ -1,4 +1,9 @@
-## Hi there 👋
+# Saran Srishankar
+
+Mathematics & Computer Science
+University of Toronto
+
+Interested in operating systems, computer architecture, embedded systems, and robotics.
 
 <!--
 **saran-srishankar/saran-srishankar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +19,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
