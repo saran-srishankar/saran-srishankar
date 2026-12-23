@@ -1,9 +1,9 @@
 # Saran Srishankar
 
-Mathematics & Computer Science
+Mathematics & Computer Science  
 University of Toronto
 
-Interested in operating systems, computer architecture, embedded systems, and robotics.
+Interested in pure math, operating systems, computer architecture, embedded systems, and robotics.
 
 <!--
 **saran-srishankar/saran-srishankar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -20,4 +20,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
+[LinkedIn](https://www.linkedin.com/in/saran-srishankar-b2778a218/)  
+
+`saran.srishankar@gmail.com`
 
